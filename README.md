@@ -7,7 +7,7 @@ Static WhatsApp-order catalog; deploy the repository root. No build step or exte
 - All displayed PKR prices, crossed-out prices and discount examples are illustrative, not confirmed shop offers. Edit product cards and their `data-price` in `index.html` when prices are supplied.
 - Product photos are representative model photos, not confirmed store inventory. Replace with client-owned product photos before commercial publication if needed. Image references are recorded below.
 - Confirm warranty, delivery and payment terms for each model, and the 20% winter offer. Add verified customer reviews, exact shop address and map pin.
-- WhatsApp and telephone retained from the previous website: +92 334 4371686.
+- WhatsApp and telephone: +92 306 3159899.
 
 ## Photo references
 

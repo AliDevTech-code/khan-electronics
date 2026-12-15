@@ -1,7 +1,7 @@
 'use strict';
 const $ = (s, root=document) => root.querySelector(s);
 const $$ = (s, root=document) => Array.from(root.querySelectorAll(s));
-const whatsapp = msg => 'https://wa.me/923344371686?text=' + encodeURIComponent(msg);
+const whatsapp = msg => 'https://wa.me/923063159899?text=' + encodeURIComponent(msg);
 const grid = $('#product-grid');
 const products = $$('.product', grid);
 const productById = new Map(products.map(p=>[p.dataset.id,p]));
